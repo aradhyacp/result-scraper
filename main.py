@@ -73,7 +73,7 @@ with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
     
 ordered_results = [results_dict[roll] for roll in roll_numbers]
 
-with open("exam_results_sem5.csv", "w", newline='') as csvfile:
+with open("exam_results_sem6.csv", "w", newline='') as csvfile:
     csv_writer = csv.writer(csvfile)
     csv_writer.writerow(["USN / Roll No", "Name of the Student", "SGPA"])
     csv_writer.writerows(ordered_results)
